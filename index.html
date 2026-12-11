@@ -66,6 +66,7 @@ img { max-width: 100%; display: block; }
 .hero .tl span, .hero .tr span, .hero .br span { display: block; }
 .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--sig); margin-right: 8px; animation: pulse 2.4s ease-in-out infinite; }
 @keyframes pulse { 50% { opacity: .25; } }
+@media (min-width: 761px) and (max-width: 1180px) { .hero .br { bottom: auto; top: 132px; } }
 @media (max-width: 760px) {
   .hero { min-height: 0; padding: 72px var(--pad) 28px; display: flex; flex-direction: column; }
   .hero .tl, .hero .tr, .hero .br, .hero figure, .hero h1 { position: static; transform: none; }
